@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { ContactForm } from "@/components/contact-form";
+export const metadata: Metadata = { title: "Contact" };
+export default function ContactPage() { return <div className="bg-zinc-100 py-16 text-zinc-950"><div className="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-[.7fr_1.3fr]"><div><p className="section-kicker">Customer service</p><h1 className="mt-2 text-5xl font-black uppercase">Contact us</h1><p className="mt-5 leading-7 text-zinc-600">Questions about an order, product documentation, or lot record? Send the team a message.</p><p className="mt-6 text-sm font-bold text-red-700">We cannot provide medical advice, dosing instructions, or guidance for human use.</p></div><div className="rounded-2xl border border-zinc-200 bg-white p-7 shadow-sm"><ContactForm /></div></div></div>; }
