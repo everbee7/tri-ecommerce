@@ -4,8 +4,8 @@ export default defineConfig({
   fullyParallel: true,
   retries: process.env.CI ? 2 : 0,
   reporter: "list",
-  use: { baseURL: "http://127.0.0.1:3000", trace: "on-first-retry" },
-  webServer: { command: "npm run dev", url: "http://127.0.0.1:3000/api/health", reuseExistingServer: !process.env.CI, timeout: 120_000 },
+  use: { baseURL: "http://localhost:3000", trace: "on-first-retry" },
+  webServer: { command: "npm run dev", url: "http://localhost:3000/api/health", reuseExistingServer: !process.env.CI, timeout: 120_000 },
   projects: [
     { name: "chromium", use: { ...devices["Desktop Chrome"] } },
     { name: "mobile-chrome", use: { ...devices["Pixel 7"] } },
